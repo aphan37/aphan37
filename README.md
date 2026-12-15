@@ -2,7 +2,7 @@
 
 Security Operations Analyst focused on SIEM engineering, detection tuning, and AI-assisted threat triage. Currently working in Splunk daily — building detections, reducing alert noise, and investigating real-world incidents.
 
-- 🔭 Currently: SOC Analyst Intern @ IBSS Corp — triaging alerts, building Splunk detection use cases, and integrating AI-assisted analysis into daily triage workflows
+- 🔭 Currently: SOC Analyst Intern @ Total Assure — triaging alerts, building Splunk detection use cases, and integrating AI-assisted analysis into daily triage workflows
 - 🎓 B.S. Computer Science, Bowie State University
 - 🏅 Splunk Enterprise Certified Admin | Splunk Cloud Certified Admin | CompTIA Security+ | Certified CMMC Professional
 - 🌱 Currently deepening my skills in cloud security and AI-enabled security operations
